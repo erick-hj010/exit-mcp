@@ -1,5 +1,7 @@
 # exit-mcp：免费临时换区实验工具
 
+![exit-mcp](promo/cover.png)
+
 给智能体临时切换上网出口的小工具。节点来自 [VPNGate](https://www.vpngate.net/)
 免费公共 VPN 池，本地内核用 [mihomo](https://github.com/MetaCubeX/mihomo)
 （需 ≥ 1.19.34 才支持 openvpn 出站类型）。免费开源，不收钱。
