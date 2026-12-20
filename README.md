@@ -1,5 +1,6 @@
 # exit-mcp：免费临时换区实验工具
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/erick-hj010-exit-mcp-jmyhms?v=5c1b3fc21df1cf8a60f63c0170a773fa)](https://m8ven.ai/mcp/erick-hj010-exit-mcp-jmyhms?s=readme)
 ![exit-mcp](promo/cover.png)
 
 给智能体临时切换上网出口的小工具。节点来自 [VPNGate](https://www.vpngate.net/)
